@@ -1,0 +1,22 @@
+{
+  "name": "homesphere-ai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n frontend,backend \"npm --prefix frontend run dev\" \"wait-on http://localhost:4173 && npm --prefix backend run dev\"",
+    "dev:all": "npm run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "start:backend": "npm --prefix backend run start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "wait-on": "^8.0.3"
+  }
+}
