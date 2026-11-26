@@ -36,9 +36,11 @@ HomeSphere AI is a premium real estate platform built with a modern React + Type
 
 ## Deployment
 
-- Frontend: Vercel
-- Backend: Render
-- Database: Supabase PostgreSQL
+- Frontend: GitHub Pages, deployed by the `Deploy frontend to GitHub Pages` workflow.
+- Backend: The API needs a separate host, such as Render; GitHub Pages only serves the frontend.
+- Database: Supabase PostgreSQL.
+
+To enable deployment, set the repository's Pages source to **GitHub Actions** in **Settings → Pages**. The frontend is available at `https://talalazeem.github.io/home-sphere/` after the workflow succeeds. API-dependent features require a deployed backend and a `VITE_API_BASE_URL` build variable.
 
 ## Folder structure
 
